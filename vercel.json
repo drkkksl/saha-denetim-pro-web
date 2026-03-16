@@ -1,0 +1,6 @@
+{
+  "name": "denetim-kalesi",
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "outputDirectory": ".next"
+}
